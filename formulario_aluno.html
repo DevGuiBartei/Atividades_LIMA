@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORMULARIO DOS ALUNOS</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <div class="img"></div>
+      <div class="login">
+        <h1>DADOS DO ALUNO CADASTRADO</h1>
+        <p>Already have an account? <a href="#">Log in</a></p>
+
+        <form action="" method="">
+          <input
+            type="text"
+            name="nome"
+            id="nome"
+            placeholder="Nome"
+            required
+          />
+
+          <input
+            type="number"
+            name="idade"
+            id="idade"
+            placeholder="Idade"
+            required
+          />
+
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Email"
+            required
+          />
+
+          <input
+            type="password"
+            name="senha"
+            id="senha"
+            placeholder="Senha"
+            required
+          />
+
+          <input
+            type="tel"
+            name="telefone"
+            id="telefone"
+            placeholder="Telefone"
+            required
+          />
+
+          <div class="options">
+            <label for="Feminino">
+              <input type="radio" name="Sexo" id="Feminino" />
+              Feminino
+            </label>
+
+            <label for="Masculino">
+              <input type="radio" name="Sexo" id="Masculino" />
+              Masculino
+            </label>
+
+            <label for="Prefiro não dizer">
+              <input type="radio" name="Sexo" id="Prefiro não dizer" />
+              Prefiro não dizer
+            </label>
+
+            <select name="estado" id="">
+              estado
+              <option value="" disabled selected>
+                Selecione apenas 1 estado
+              </option>
+              <option value="São Paulo">São Paulo</option>
+              <option value="Minas Gerais">Minas Gerais</option>
+              <option value="Santa Catarina">Santa Catarina</option>
+              <option value="Paraná">Paraná</option>
+              <option value="Bahia">Bahia</option>
+              <option value="Rio Grande do Sul">São Paulo</option>
+            </select>
+          </div>
+
+          <button class="button">Enviar Formulário</button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
